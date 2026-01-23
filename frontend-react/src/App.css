@@ -1,0 +1,31 @@
+#root { max-width: 1200px; margin: 0 auto; padding: 2rem; font-family: 'Inter', system-ui, sans-serif; }
+
+header { text-align: center; margin-bottom: 2rem; }
+h1 { color: #2c3e50; margin-bottom: 0.5rem; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem; }
+
+.card { background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); color: #333; }
+
+.form-group { margin-bottom: 1rem; text-align: left; }
+.form-group label { display: block; margin-bottom: 0.5rem; font-weight: bold; font-size: 0.9rem; }
+input { width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; }
+
+button {
+  width: 100%; padding: 1rem; background-color: #3498db; color: white;
+  border: none; border-radius: 6px; font-size: 1rem; cursor: pointer; transition: background 0.3s;
+}
+button:hover { background-color: #2980b9; }
+
+/* Status Boxes */
+.status-box { padding: 1.5rem; border-radius: 8px; text-align: center; color: white; margin-bottom: 1rem; }
+.normal { background-color: #27ae60; }
+.alert { background-color: #e74c3c; animation: pulse 2s infinite; }
+
+/* Reasoning Section */
+.reasoning-box { background: #fff3cd; color: #856404; padding: 1rem; border-radius: 6px; text-align: left; border-left: 4px solid #ffeeba; }
+.action-required { margin-top: 10px; font-weight: bold; color: #d35400; }
+
+.chart-container { height: 300px; }
+
+@keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.8; } 100% { opacity: 1; } }
