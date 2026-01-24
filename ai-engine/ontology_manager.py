@@ -19,7 +19,7 @@ class ClimateOntology:
             
             class Storm(ExtremeEvent):
                 pass
-                
+            
             class ColdWave(ExtremeEvent):
                 pass
 

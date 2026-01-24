@@ -4,3 +4,4 @@ scikit-learn
 tensorflow
 owlready2
 flask
+flask-cors
