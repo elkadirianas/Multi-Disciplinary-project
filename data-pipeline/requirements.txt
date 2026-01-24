@@ -1,0 +1,4 @@
+pandas
+pyspark
+requests
+beautifulsoup4
